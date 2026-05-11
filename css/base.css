@@ -100,6 +100,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: var(--space-16);
   background: var(--color-bg);
+  overflow-x: hidden;
 }
 
 body {

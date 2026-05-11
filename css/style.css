@@ -1852,6 +1852,15 @@ section {
   .hero__actions { justify-self: start; gap: var(--space-5); flex-wrap: wrap; }
   .hero__scroll { display: none; }
 
+  .hero__meta {
+    position: fixed;
+    top: 4.5rem;
+    left: clamp(var(--space-5), 4vw, var(--space-10));
+    right: clamp(var(--space-5), 4vw, var(--space-10));
+    z-index: 99;
+    pointer-events: none;
+  }
+
   .manifesto__grid,
   .ritual__grid,
   .detail,
@@ -1896,7 +1905,9 @@ section {
   }
 
   .gallery__stage {
-    height: clamp(280px, 55vw, 420px);
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
   }
 
   .gallery__panel {
@@ -1954,7 +1965,7 @@ section {
 
 @media (max-width: 500px) {
   .svc-card__ribbon { font-size: 9px; padding: 4px 10px; }
-  .gallery__stage { height: clamp(260px, 80vw, 380px); }
+  .gallery__stage { width: 100%; height: auto; aspect-ratio: 3 / 4; }
   .gallery__arrow { width: 44px; height: 44px; }
   .gallery__panel { flex-direction: column; }
   .gallery__thumbs { grid-template-columns: repeat(4, 1fr); }
