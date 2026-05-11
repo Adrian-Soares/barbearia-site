@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Atelier Navalha — barbearia de alta costura masculina. Cortes, barba e ritual em um santuário escuro em pleno coração da cidade."
+    />
+    <meta property="og:title" content="Atelier Navalha — Barbearia de Autor" />
+    <meta property="og:description" content="Cortes, barba e ritual em pleno coração da cidade." />
+    <title>Atelier Navalha · Barbearia de Autor</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700,900&f[]=satoshi@300,400,500,700&f[]=tanker@400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="%230a0908"/><text x="16" y="22" font-family="serif" font-size="20" font-weight="700" fill="%23c8a45c" text-anchor="middle">A</text></svg>'
+    />
+  </head>
+  <body>
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__inner">
+        <svg class="loader__logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M60 14 L102 96 L18 96 Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.2"
+            class="loader__shape"
+          />
+          <line
+            x1="22"
+            y1="60"
+            x2="98"
+            y2="60"
+            stroke="currentColor"
+            stroke-width="1"
+            class="loader__line"
+          />
+        </svg>
+        <span class="loader__text">A · N</span>
+      </div>
+      <div class="loader__counter" id="loaderCounter">00</div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+      <a href="#top" class="header__brand" aria-label="Atelier Navalha — início">
+        <svg class="brand-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 5 L41 39 L7 39 Z" fill="none" stroke="currentColor" stroke-width="1.4" />
+          <line x1="10" y1="24" x2="38" y2="24" stroke="currentColor" stroke-width="1" />
+          <circle cx="24" cy="24" r="2.4" fill="currentColor" />
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__top">Atelier</span>
+          <span class="brand-wordmark__bot">Navalha</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#manifesto" class="nav__link"><span>01</span>Manifesto</a>
+        <a href="#servicos" class="nav__link"><span>02</span>Serviços</a>
+        <a href="#galeria" class="nav__link"><span>03</span>Galeria</a>
+        <a href="#mestres" class="nav__link"><span>04</span>Mestres</a>
+        <a href="#ritual" class="nav__link"><span>05</span>Ritual</a>
+      </nav>
+
+      <a href="#agendar" class="cta cta--small">
+        Reservar
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none" />
+        </svg>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav>
+        <a href="#manifesto"><em>01</em>Manifesto</a>
+        <a href="#servicos"><em>02</em>Serviços</a>
+        <a href="#galeria"><em>03</em>Galeria</a>
+        <a href="#mestres"><em>04</em>Mestres</a>
+        <a href="#ritual"><em>05</em>Ritual</a>
+        <a href="#agendar" class="mobile-menu__cta">Reservar</a>
+      </nav>
+    </div>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__bg">
+          <img src="img/hero.png" alt="" class="hero__img" />
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__grid">
+          <div class="hero__meta">
+            <span class="eyebrow">Est. 2019 · Recife · BR</span>
+            <span class="eyebrow eyebrow--end">N° 042</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero__word" data-reveal>O homem</span>
+            <span class="hero__word hero__word--italic" data-reveal>se esculpe</span>
+            <span class="hero__word" data-reveal>em silêncio.</span>
+          </h1>
+
+          <div class="hero__bottom">
+            <p class="hero__lede" data-reveal>
+              Atelier Navalha não é uma barbearia. É um ritual. Um santuário escuro onde a navalha
+              encontra a paciência e a paciência vira presença.
+            </p>
+
+            <div class="hero__actions" data-reveal>
+              <a href="#agendar" class="cta">
+                <span>Reservar Sessão</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                  <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" />
+                </svg>
+              </a>
+              <a href="#manifesto" class="link-arrow">
+                <span>Leia o manifesto</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                  <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" fill="none" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Role · Scroll</span>
+          <div class="hero__scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Corte de Autor</span><span class="dot">✦</span>
+          <span>Barba à Navalha</span><span class="dot">✦</span>
+          <span>Tratamento Capilar</span><span class="dot">✦</span>
+          <span>Ritual Completo</span><span class="dot">✦</span>
+          <span>Whisky Cortesia</span><span class="dot">✦</span>
+          <span>Corte de Autor</span><span class="dot">✦</span>
+          <span>Barba à Navalha</span><span class="dot">✦</span>
+          <span>Tratamento Capilar</span><span class="dot">✦</span>
+          <span>Ritual Completo</span><span class="dot">✦</span>
+          <span>Whisky Cortesia</span><span class="dot">✦</span>
+        </div>
+      </section>
+
+      <!-- MANIFESTO -->
+      <section class="manifesto" id="manifesto">
+        <div class="section-head">
+          <span class="section-num">01 / Manifesto</span>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="manifesto__grid">
+          <div class="manifesto__left">
+            <h2 class="display" data-reveal>
+              Aqui o <em>tempo</em> <br />
+              não <span class="under">corre.</span> <br />
+              Ele <em>repousa</em> <br />
+              na cadeira.
+            </h2>
+          </div>
+
+          <div class="manifesto__right">
+            <p data-reveal>
+              Cada cliente é uma <strong>obra inacabada</strong>. Cada corte é uma decisão estética
+              tomada em conjunto — barbeiro e homem, espelho e silêncio.
+            </p>
+            <p data-reveal>
+              Trabalhamos com lâminas afiadas à mão, óleos prensados a frio e a certeza de que o
+              cuidado masculino é mais antigo que qualquer modismo. Não somos rápidos. Somos exatos.
+            </p>
+            <p data-reveal>
+              Sente. Respire. Confie na navalha.
+            </p>
+            <div class="manifesto__sig" data-reveal>
+              <svg viewBox="0 8.699999809265137 194.0749969482422 49.599998474121094" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path
+                  d="M12.20 40.90Q11.25 40.90 10.25 40.85Q9.25 40.80 8.25 40.65Q6.05 40.30 4.17 39.58Q2.30 38.85 1.15 37.70Q0 36.55 0 35Q0 32.65 1.38 31.05Q2.75 29.45 4.93 28.55Q7.10 27.65 9.45 27.50Q10.15 25.85 11.10 23.85Q12.05 21.85 13.10 19.82Q14.15 17.80 15.10 16.13Q16.05 14.45 16.70 13.50Q17.45 12.40 19.25 12.40Q19.95 12.40 19.95 12.80Q19.95 13.05 19.40 13.70Q17.25 16.60 15.20 20.05Q13.15 23.50 11.15 27.50Q24.65 27.80 29.50 34.25Q31.70 32.70 33.48 30.75Q35.25 28.80 36.30 26.55Q37.35 24.30 37.35 21.95Q37.35 19.10 35.83 17.02Q34.30 14.95 31.73 13.63Q29.15 12.30 26.03 11.67Q22.90 11.05 19.75 11.05Q11.30 11.05 4.75 14.75Q4.40 14.95 4.10 14.95Q3.45 14.95 3.45 14.20Q3.45 13.05 5 12.25Q6.60 11.40 9.13 10.82Q11.65 10.25 14.33 9.97Q17 9.70 19 9.70Q22.75 9.70 26.38 10.45Q30 11.20 32.90 12.72Q35.80 14.25 37.55 16.60Q39.30 18.95 39.30 22.20Q39.30 24.90 38.08 27.42Q36.85 29.95 34.85 32.08Q32.85 34.20 30.45 35.80Q30.65 36.20 30.65 36.50Q30.65 37.20 30.15 37.20Q29.95 37.20 29.45 36.40Q21.95 40.90 12.20 40.90M11.50 39.75Q20.95 39.75 28.40 35Q27.20 33.50 25.23 32.33Q23.25 31.15 20.90 30.35Q18.55 29.55 16.20 29.13Q13.85 28.70 11.85 28.70Q11.50 28.70 11.20 28.70Q10.90 28.70 10.55 28.75Q7.55 35.10 7.55 37.30Q7.55 37.50 7.63 37.70Q7.70 37.90 7.70 38.10Q7.70 38.75 7.10 38.75Q6.30 38.75 6.30 37.40Q6.30 35.15 8.85 28.95Q2.20 30.05 2.20 35.10Q2.20 37.05 4.20 38.15Q6.20 39.25 8.85 39.65Q9.55 39.70 10.20 39.73Q10.85 39.75 11.50 39.75ZM41.75 38.15Q40.20 38.15 40.20 36.45Q40.20 33.90 42.70 30.20Q45.15 26.55 47.55 25.70Q48.00 25.55 48.40 25.45Q48.80 25.35 49.20 25.35Q51.00 25.35 51.80 26.60Q51.95 26.80 51.95 26.95Q51.95 27.05 51.60 27.10Q51.30 27.15 51.10 27.45Q49.90 29.40 49.90 33.30Q49.90 36.90 51.45 36.90Q52.50 36.90 54.50 34.70Q54.80 34.40 55.35 33.65Q55.90 32.90 56.45 32.13Q57 31.35 57.20 31.10Q57.35 30.95 57.45 30.95Q57.65 30.95 57.65 31.30Q57.65 31.55 57.35 32Q56.25 33.75 54.85 35.40Q53.45 37.05 52.45 37.55Q51.55 38 50.65 38Q47.60 38 47.60 33.70Q47.60 33.35 47.63 32.98Q47.65 32.60 47.70 32.20Q44.30 38.15 41.75 38.15M42.60 36.65Q43.15 36.65 43.90 36.02Q44.65 35.40 45.45 34.35Q46.65 32.75 47.70 30.95Q48.75 29.15 49.55 27.05Q49.40 27 49.10 27Q47.05 27 44.95 29.55Q41.90 33.20 41.90 35.60Q41.90 36.65 42.60 36.65ZM58.55 37.85Q56.75 37.85 56.75 35.25Q56.75 34.40 57.05 33.30Q57.35 32.20 58.00 31.10L57.40 31.95Q56.95 32.55 56.78 32.85Q56.60 33.15 56.15 33.65Q55.90 33.90 55.65 33.90Q55.40 33.90 55.40 33.70Q55.40 33.45 55.60 33.20Q55.80 32.95 56.48 31.93Q57.15 30.90 58.00 29.65Q58.50 28.95 59.18 28.20Q59.85 27.45 60.85 27.45Q61.15 27.45 61.40 27.57Q61.65 27.70 61.65 27.90Q61.65 28.15 61.45 28.40Q59.80 30.70 59.03 32.48Q58.25 34.25 58.25 35.55Q58.25 36.60 59.25 36.60Q59.95 36.60 60.70 36.10Q61.45 35.60 62.45 34.40Q63.25 33.50 63.88 32.63Q64.50 31.75 65.00 30.65L64.90 28.45Q64.90 25.60 67.05 24.80Q67.45 24.65 67.65 24.65Q68.30 24.65 68.30 25.55Q68.30 27.65 66.40 30.45L66.40 30.75Q66.40 32 67.20 33.10Q67.60 33.70 68.08 33.95Q68.55 34.20 69.05 34.20Q70.05 34.20 70.93 33.42Q71.80 32.65 72.65 31.25Q72.80 31.05 72.90 31.05Q73.15 31.05 73.15 31.65Q73.15 31.90 73.05 32.10Q72.15 33.50 71.20 34.30Q70.25 35.10 68.90 35.10Q67.40 35.10 66.53 34.13Q65.65 33.15 65.40 31.70Q64.65 33.25 62.30 35.65Q61.20 36.85 60.23 37.35Q59.25 37.85 58.55 37.85ZM76.55 25.25Q75.35 25.25 75.35 24.05Q75.35 23.45 75.80 23Q76.30 22.50 76.95 22.50Q78.15 22.50 78.15 23.70Q78.15 24.30 77.70 24.75Q77.20 25.25 76.55 25.25M73.65 38.85Q70.90 38.85 70.90 35.90Q70.90 34.50 71.90 31.80Q72.35 30.55 72.83 29.67Q73.30 28.80 73.80 28.05Q74.10 27.60 74.50 27.60Q74.90 27.60 75.30 28Q75.55 28.25 75.55 28.65Q75.55 29 75.35 29.35Q74.25 31.05 73.55 32.77Q72.85 34.50 72.85 35.85Q72.85 37.65 74.15 37.65Q74.85 37.65 75.75 37.27Q76.65 36.90 77.55 36.10Q78.15 35.55 78.83 34.85Q79.50 34.15 80.20 33.20Q81.50 31.60 81.50 31.60Q81.75 31.60 81.75 32Q81.75 32.40 81.40 32.80Q76.85 38.85 73.65 38.85ZM92.90 40.80Q90.20 40.80 88.55 39.60Q86.60 38.25 86.60 35.70Q86.60 32.80 89.05 30.35Q91.20 28.20 94.25 27.35Q96.75 26.65 100.75 26.30Q104.75 25.95 110.20 26Q111.60 24.35 112.50 23.27Q113.40 22.20 114.05 21.40Q114.70 20.60 115.33 19.82Q115.95 19.05 116.75 17.95L119.55 14.20Q119.80 13.95 120 13.95Q120.65 13.95 120.65 14.55Q120.65 14.60 120.55 14.90L117.45 19.05Q117.15 19.45 116.45 20.35Q115.75 21.25 114.95 22.35Q114.15 23.45 113.38 24.45Q112.60 25.45 112.15 26.05Q113.40 26.10 114.63 26.30Q115.85 26.50 117.05 26.75Q118.45 20.45 120.65 14.85Q121 14 121.45 12.97Q121.90 11.95 122.65 10.45Q122.80 10.10 124 9.40Q125.15 8.70 125.55 8.70Q126 8.70 126 9.15Q126 9.30 125.75 9.70Q121.45 16.85 118.70 27.20Q120.95 27.85 120.95 28.50Q120.95 29 120.40 29Q120.35 29 120.05 28.88Q119.75 28.75 119.50 28.70Q119.10 28.50 118.80 28.42Q118.50 28.35 118.40 28.30Q117.70 31.30 117.33 33.67Q116.95 36.05 116.95 37.80Q116.95 39.50 117.45 39.50Q117.90 39.50 118.65 38.90Q119.45 38.25 119.60 38.25Q120.05 38.25 120.05 38.80Q120.05 39.35 119.10 39.90Q118.15 40.50 117.45 40.50Q115.55 40.50 115.55 37.35Q115.55 35.75 115.85 33.40Q116.15 31.05 116.80 28Q115.55 27.80 114.08 27.73Q112.60 27.65 110.90 27.60Q110.15 28.55 109.20 29.65Q108.25 30.75 106.95 32.10Q105.30 33.90 104.20 35Q103.10 36.10 102.33 36.77Q101.55 37.45 100.80 38Q97.05 40.80 92.90 40.80M92.30 38.85Q96.05 38.85 99.75 36.35Q100.90 35.55 102.43 34.17Q103.95 32.80 105.70 30.95Q106.35 30.25 107.10 29.48Q107.85 28.70 108.80 27.60L107.40 27.60Q103.10 27.60 99.85 27.88Q96.60 28.15 94.40 28.75Q93.15 29.10 92.03 29.75Q90.90 30.40 90.05 31.20Q87.95 33.20 87.95 35.60Q87.95 37.15 89.35 38.10Q90.55 38.85 92.30 38.85ZM133.55 38.80Q131.85 38.80 131.18 37.90Q130.50 37 130.50 35.60Q130.50 34.45 130.88 33.17Q131.25 31.90 131.80 30.80Q132.35 29.70 132.75 29.05Q132.60 29.10 132.45 29.13Q132.30 29.15 132.10 29.15Q131.40 29.15 130.55 28.65Q129.65 28.05 129.65 27.40Q129.35 28.10 128.83 29Q128.30 29.90 127.60 30.95Q125.75 33.85 125.15 33.85Q124.95 33.85 124.95 33.65Q124.95 33.45 125.25 33.05Q126.20 31.75 127.18 30.05Q128.15 28.35 129.15 26.25Q129.10 26 129.08 25.75Q129.05 25.50 129.05 25.15Q129.05 24 129.50 22.50Q130.05 20.60 130.85 20.60Q131.35 20.60 131.80 21.50Q131.95 21.85 132.05 22.17Q132.15 22.50 132.15 22.85Q132.15 24.05 130.10 26.50Q130.55 28.05 131.85 28.05Q132.80 28.05 133.60 27.10Q134.45 26.10 134.80 26.10Q135.25 26.10 135.60 26.45Q135.95 26.80 135.95 27.35Q135.95 27.30 135.33 28.25Q134.70 29.20 133.90 30.90Q133.10 32.60 132.78 33.80Q132.45 35 132.45 35.95Q132.45 37.70 134.10 37.70Q135.70 37.70 138.15 35.25Q138.95 34.40 140 33.10Q141.30 31.50 141.30 31.50Q141.50 31.50 141.50 31.80Q141.50 32.20 141.20 32.65Q140.50 33.75 139.68 34.83Q138.85 35.90 138.15 36.55Q135.85 38.80 133.55 38.80ZM140.60 38.15Q139.05 38.15 139.05 36.45Q139.05 33.90 141.55 30.20Q144 26.55 146.40 25.70Q146.85 25.55 147.25 25.45Q147.65 25.35 148.05 25.35Q149.85 25.35 150.65 26.60Q150.80 26.80 150.80 26.95Q150.80 27.05 150.45 27.10Q150.15 27.15 149.95 27.45Q148.75 29.40 148.75 33.30Q148.75 36.90 150.30 36.90Q151.35 36.90 153.35 34.70Q153.65 34.40 154.20 33.65Q154.75 32.90 155.30 32.13Q155.85 31.35 156.05 31.10Q156.20 30.95 156.30 30.95Q156.50 30.95 156.50 31.30Q156.50 31.55 156.20 32Q155.10 33.75 153.70 35.40Q152.30 37.05 151.30 37.55Q150.40 38 149.50 38Q146.45 38 146.45 33.70Q146.45 33.35 146.47 32.98Q146.50 32.60 146.55 32.20Q143.15 38.15 140.60 38.15M141.45 36.65Q142 36.65 142.75 36.02Q143.50 35.40 144.30 34.35Q145.50 32.75 146.55 30.95Q147.60 29.15 148.40 27.05Q148.25 27 147.95 27Q145.90 27 143.80 29.55Q140.75 33.20 140.75 35.60Q140.75 36.65 141.45 36.65ZM145.65 58.30Q143.20 58.30 141.65 56.90Q140.00 55.45 140.00 53.15Q140.00 47.80 147.60 42.90Q154.05 38.75 160.10 37.80Q160.30 36.85 160.58 35.40Q160.85 33.95 161.25 32.05Q157.85 38 155.30 38Q153.75 38 153.75 36.30Q153.75 33.75 156.25 30.05Q158.70 26.40 161.10 25.55Q161.55 25.40 161.98 25.30Q162.40 25.20 162.75 25.20Q163.55 25.20 164.45 25.65Q164.85 25.85 165.15 26.13Q165.45 26.40 165.45 26.75Q165.45 26.95 165.00 27.10Q164.55 27.25 164.40 27.55L163.85 30.10Q163.60 31.35 163.13 33.27Q162.65 35.20 162.10 37.75L162.30 37.75Q164.95 37.75 164.95 38.90Q164.95 39.20 164.75 39.20Q164.75 39.20 164.35 38.95Q163.95 38.70 162.90 38.70Q162.65 38.70 162.40 38.70Q162.15 38.70 161.90 38.75Q160.95 42.50 159.75 45.42Q158.55 48.35 157.15 50.40Q151.75 58.30 145.65 58.30M156.15 36.50Q156.70 36.50 157.45 35.88Q158.20 35.25 159.00 34.20Q160.20 32.60 161.25 30.80Q162.30 29 163.10 26.90Q162.95 26.85 162.65 26.85Q160.60 26.85 158.50 29.40Q155.45 33.05 155.45 35.45Q155.45 36.50 156.15 36.50M145.85 57.60Q149.00 57.60 151.95 55Q154.30 53 156.20 49.75Q158.85 45.20 160.05 38.70Q156.80 39.20 152.20 41.55Q149.90 42.70 148.15 43.85Q146.40 45 145.20 46.15Q141.45 49.75 141.45 53.30Q141.45 55.25 142.65 56.40Q143.95 57.60 145.85 57.60ZM167.30 38.15Q165.75 38.15 165.75 36.45Q165.75 33.90 168.25 30.20Q170.70 26.55 173.10 25.70Q173.55 25.55 173.95 25.45Q174.35 25.35 174.75 25.35Q176.55 25.35 177.35 26.60Q177.50 26.80 177.50 26.95Q177.50 27.05 177.15 27.10Q176.85 27.15 176.65 27.45Q175.45 29.40 175.45 33.30Q175.45 36.90 177.00 36.90Q178.05 36.90 180.05 34.70Q180.35 34.40 180.90 33.65Q181.45 32.90 182.00 32.13Q182.55 31.35 182.75 31.10Q182.90 30.95 183.00 30.95Q183.20 30.95 183.20 31.30Q183.20 31.55 182.90 32Q181.80 33.75 180.40 35.40Q179.00 37.05 178.00 37.55Q177.10 38 176.20 38Q173.15 38 173.15 33.70Q173.15 33.35 173.18 32.98Q173.20 32.60 173.25 32.20Q169.85 38.15 167.30 38.15M168.15 36.65Q168.70 36.65 169.45 36.02Q170.20 35.40 171.00 34.35Q172.20 32.75 173.25 30.95Q174.30 29.15 175.10 27.05Q174.95 27 174.65 27Q172.60 27 170.50 29.55Q167.45 33.20 167.45 35.60Q167.45 36.65 168.15 36.65M172.15 23.30Q171.90 23.30 171.90 23.10Q171.90 22 172.60 21.45Q173.30 20.90 174.25 20.90Q175.05 20.90 175.95 21.30Q176.85 21.75 177.50 21.75Q178.45 21.75 179.00 20.75Q179.30 20.75 179.30 20.95Q179.35 22.05 178.65 22.60Q177.95 23.15 176.95 23.15Q176.15 23.15 175.25 22.75Q174.30 22.30 173.65 22.30Q172.70 22.30 172.15 23.30ZM182.35 38.60Q180.60 38.60 180.60 36.55Q180.60 33.70 183.10 29.85Q183.05 29.60 183.03 29.30Q183.00 29 183.00 28.75Q183.00 26.95 184.20 25.25Q185.40 23.55 187.15 23.55Q188.65 23.55 189.18 24.60Q189.70 25.65 189.70 26.95Q189.70 28.05 189.45 29.05Q189.20 30.10 188.70 31.40Q188.20 32.70 187.45 34.15Q188.20 34.60 189.15 34.60Q190.00 34.60 190.75 34.38Q191.50 34.15 192.15 33.50Q192.80 32.85 193.18 32.35Q193.55 31.85 193.50 31.90Q193.60 31.80 193.70 31.80Q193.90 31.80 194.03 32.05Q194.15 32.30 193.95 32.55Q193.15 33.70 191.88 34.58Q190.60 35.45 189.10 35.45Q187.95 35.45 187.10 34.95Q184.80 38.60 182.35 38.60M186.80 33.70Q187.45 32.10 187.80 30.95Q188.15 29.80 188.15 28.80L188.15 28.40Q188.15 27.05 187.70 25.88Q187.25 24.70 186.40 24.70Q185.25 24.70 184.60 26.10Q184.15 27.05 184.15 28.20L184.15 28.50Q184.95 27.55 185.75 27.55Q186.50 27.55 186.85 28.05Q187.00 28.25 187.00 28.40Q187.00 28.70 186.40 28.70Q185.50 28.70 184.50 30.60Q185.20 32.55 186.80 33.70M183.15 37.40Q183.80 37.40 185.00 36.20Q185.50 35.70 185.85 35.25Q186.20 34.80 186.40 34.40Q184.70 33.25 183.90 31.85Q182.40 35 182.40 36.40Q182.40 37.40 183.15 37.40Z"
+                  stroke="currentColor"
+                  stroke-width="1.2"
+                  fill="none"
+                />
+              </svg>
+              <span>— Davi Aragão, mestre-fundador</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="services" id="servicos">
+        <div class="section-head">
+          <span class="section-num">02 / Serviços</span>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="services__intro">
+          <h2 class="display" data-reveal>
+            O <em>cardápio</em> <br />
+            do cuidado.
+          </h2>
+          <p class="services__tagline" data-reveal>
+            Cada serviço é conduzido sem pressa — do diagnóstico ao toque final.
+          </p>
+        </div>
+
+        <div class="services__board">
+
+          <!-- Destaque: Ritual Atelier -->
+          <article class="svc-card svc-card--feature" data-reveal>
+            <div class="svc-card__bg" style="background-image: url('img/interior.png')"></div>
+            <span class="svc-card__ribbon">Mais Completo</span>
+            <div class="svc-card__roman" aria-hidden="true">III</div>
+
+            <div class="svc-card__top">
+              <div class="svc-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="38" height="38" fill="none">
+                  <circle cx="24" cy="24" r="11" stroke="currentColor" stroke-width="1.2"/>
+                  <path d="M24 13v-5M24 40v-5M13 24H8M40 24h-5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="svc-card__num-label">III</span>
+            </div>
+
+            <h3 class="svc-card__name">Ritual Atelier</h3>
+            <p class="svc-card__desc">
+              Duas horas para o homem se reencontrar. A experiência mais completa da casa — corte, barba, massagem e whisky japonês.
+            </p>
+
+            <ul class="svc-card__includes">
+              <li>Corte à tesoura e máquina</li>
+              <li>Barba à navalha alemã</li>
+              <li>Massagem facial e esfoliação</li>
+              <li>Dose de whisky japonês</li>
+            </ul>
+
+            <div class="svc-card__footer">
+              <span class="svc-card__time">2 h · sessão privada</span>
+              <div class="svc-card__price-group">
+                <span class="svc-card__price">R$ 280</span>
+                <a href="#agendar" class="svc-card__cta">Reservar</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Grid 2×2 -->
+          <div class="svc-grid">
+
+            <article class="svc-card" data-reveal>
+              <div class="svc-card__bg" style="background-image: url('img/cut-1.png')"></div>
+              <div class="svc-card__accent"></div>
+              <div class="svc-card__top">
+                <div class="svc-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="28" height="28" fill="none">
+                    <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="14" cy="34" r="5" stroke="currentColor" stroke-width="1.3"/>
+                    <path d="M19 14l15-3M19 34l15 3M34 11v26" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="svc-card__num-label">I</span>
+              </div>
+              <h3 class="svc-card__name">Corte de Autor</h3>
+              <p class="svc-card__desc">Diagnóstico, lavagem com tonalizante negro, corte à tesoura e finalização com pomada artesanal.</p>
+              <div class="svc-card__footer">
+                <span class="svc-card__time">45 min</span>
+                <span class="svc-card__price">R$ 120</span>
+              </div>
+            </article>
+
+            <article class="svc-card" data-reveal>
+              <div class="svc-card__bg" style="background-image: url('img/cut-2.png')"></div>
+              <div class="svc-card__accent"></div>
+              <div class="svc-card__top">
+                <div class="svc-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="28" height="28" fill="none">
+                    <rect x="18" y="7" width="12" height="22" rx="6" stroke="currentColor" stroke-width="1.3"/>
+                    <path d="M20 15h8M20 19h8M20 23h8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+                    <path d="M24 29v10M19 39h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="svc-card__num-label">II</span>
+              </div>
+              <h3 class="svc-card__name">Barba à Navalha</h3>
+              <p class="svc-card__desc">Compressa quente, óleo essencial, espuma em pincel de texugo e duas passadas de navalha alemã.</p>
+              <div class="svc-card__footer">
+                <span class="svc-card__time">35 min</span>
+                <span class="svc-card__price">R$ 95</span>
+              </div>
+            </article>
+
+            <article class="svc-card" data-reveal>
+              <div class="svc-card__bg" style="background-image: url('img/cut-3.png')"></div>
+              <div class="svc-card__accent"></div>
+              <div class="svc-card__top">
+                <div class="svc-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="28" height="28" fill="none">
+                    <path d="M24 6C24 6 10 20 10 30a14 14 0 0 0 28 0C38 20 24 6 24 6z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                    <path d="M24 24v6M21 28l3 4 3-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="svc-card__num-label">IV</span>
+              </div>
+              <h3 class="svc-card__name">Tratamento Capilar</h3>
+              <p class="svc-card__desc">Hidratação profunda com argila negra, máscara de ervas e massagem relaxante no couro cabeludo.</p>
+              <div class="svc-card__footer">
+                <span class="svc-card__time">40 min</span>
+                <span class="svc-card__price">R$ 110</span>
+              </div>
+            </article>
+
+            <article class="svc-card" data-reveal>
+              <div class="svc-card__bg" style="background-image: url('img/cut-4.png')"></div>
+              <div class="svc-card__accent"></div>
+              <div class="svc-card__top">
+                <div class="svc-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="28" height="28" fill="none">
+                    <path d="M24 9l4 8 9 1.3-6.5 6.3 1.5 9L24 29l-8 4.6 1.5-9L11 18.3 20 17z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                    <path d="M16 39h16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="svc-card__num-label">V</span>
+              </div>
+              <h3 class="svc-card__name">Sessão Padrinho</h3>
+              <p class="svc-card__desc">Experiência privada para o noivo e até quatro padrinhos: cortes, barbas, drinks e fotografia profissional.</p>
+              <div class="svc-card__footer">
+                <span class="svc-card__time">3 h · privê</span>
+                <span class="svc-card__price">sob consulta</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- FULL BLEED INTERIOR -->
+      <section class="full-bleed">
+        <img src="img/interior.png" alt="Interior do Atelier Navalha" />
+        <div class="full-bleed__caption">
+          <span class="eyebrow">Nosso espaço · Rua das Trincheiras, 142</span>
+          <p>“Cinco poltronas. Doze lâmpadas. Um único compromisso.”</p>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery" id="galeria">
+        <div class="section-head">
+          <span class="section-num">03 / Galeria</span>
+          <span class="section-line"></span>
+          <span class="gallery__count">04 registros</span>
+        </div>
+
+        <h2 class="display section-title" data-reveal>
+          Cortes que <br />
+          <em>contam</em> história.
+        </h2>
+
+        <div class="gallery__slider" data-reveal>
+
+          <!-- Imagem principal -->
+          <div class="gallery__stage">
+            <div class="gallery__slides" id="gallerySlides">
+              <figure class="gallery__slide is-active">
+                <button class="gallery__trigger" data-idx="0" aria-label="Ampliar imagem">
+                  <img src="img/cut-1.png" alt="Fade Côncavo" />
+                </button>
+              </figure>
+              <figure class="gallery__slide">
+                <button class="gallery__trigger" data-idx="1" aria-label="Ampliar imagem">
+                  <img src="img/cut-2.png" alt="Navalha à Vapor" />
+                </button>
+              </figure>
+              <figure class="gallery__slide">
+                <button class="gallery__trigger" data-idx="2" aria-label="Ampliar imagem">
+                  <img src="img/cut-3.png" alt="Textura Bruta" />
+                </button>
+              </figure>
+              <figure class="gallery__slide">
+                <button class="gallery__trigger" data-idx="3" aria-label="Ampliar imagem">
+                  <img src="img/cut-4.png" alt="Cavalheiro" />
+                </button>
+              </figure>
+            </div>
+
+            <button class="gallery__arrow gallery__arrow--prev" id="sliderPrev" aria-label="Imagem anterior">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <button class="gallery__arrow gallery__arrow--next" id="sliderNext" aria-label="Próxima imagem">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Painel lateral: info + miniaturas + contador -->
+          <div class="gallery__panel">
+            <div class="gallery__panel-top">
+              <span class="gallery__service" id="sliderService">Corte de Autor</span>
+              <h3 class="gallery__title" id="sliderTitle">Fade Côncavo</h3>
+            </div>
+
+            <div class="gallery__thumbs">
+              <button class="gallery__thumb is-active" data-idx="0" aria-label="Fade Côncavo">
+                <img src="img/cut-1.png" alt="" />
+              </button>
+              <button class="gallery__thumb" data-idx="1" aria-label="Navalha à Vapor">
+                <img src="img/cut-2.png" alt="" />
+              </button>
+              <button class="gallery__thumb" data-idx="2" aria-label="Textura Bruta">
+                <img src="img/cut-3.png" alt="" />
+              </button>
+              <button class="gallery__thumb" data-idx="3" aria-label="Cavalheiro">
+                <img src="img/cut-4.png" alt="" />
+              </button>
+            </div>
+
+            <div class="gallery__nav">
+              <span class="gallery__cur" id="sliderCurrent">01</span>
+              <div class="gallery__track">
+                <div class="gallery__bar" id="sliderBar"></div>
+              </div>
+              <span class="gallery__tot">04</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- GALLERY MODAL -->
+      <div class="lbx" id="galleryModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <!-- Fundo desfocado -->
+        <div class="lbx__backdrop" id="galleryModalBg"></div>
+
+        <!-- Seta prev — fora do frame -->
+        <button class="lbx__arrow lbx__arrow--prev" id="galleryModalPrev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M15 19l-7-7 7-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Frame central -->
+        <div class="lbx__frame">
+          <!-- Badge número -->
+          <div class="lbx__num" id="galleryModalNum">N° 01</div>
+
+          <!-- Imagem -->
+          <div class="lbx__img-wrap">
+            <img class="lbx__img" id="galleryModalImg" src="" alt="" />
+          </div>
+
+          <!-- Overlay inferior com info -->
+          <div class="lbx__overlay">
+            <div class="lbx__meta">
+              <p class="lbx__service" id="galleryModalService"></p>
+              <h3 class="lbx__title" id="galleryModalTitle"></h3>
+            </div>
+            <div class="lbx__progress">
+              <span class="lbx__cur" id="galleryModalCurrent">1</span>
+              <div class="lbx__track"><div class="lbx__bar" id="galleryModalBar"></div></div>
+              <span class="lbx__tot" id="galleryModalTotal">4</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seta next — fora do frame -->
+        <button class="lbx__arrow lbx__arrow--next" id="galleryModalNext" aria-label="Próximo">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Fechar -->
+        <button class="lbx__close" id="galleryModalClose" aria-label="Fechar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- BARBERS -->
+      <section class="barbers" id="mestres">
+        <div class="section-head">
+          <span class="section-num">04 / Mestres</span>
+          <span class="section-line"></span>
+        </div>
+
+        <h2 class="display section-title" data-reveal>
+          As mãos por trás <br />
+          da <em>lâmina</em>.
+        </h2>
+
+        <div class="barbers__list">
+          <article class="barber" data-reveal>
+            <div class="barber__img-wrap">
+              <img src="img/barber-1.png" alt="Davi Aragão, mestre barbeiro" />
+              <span class="barber__num">M—01</span>
+            </div>
+            <div class="barber__info">
+              <h3>Davi <em>Aragão</em></h3>
+              <span class="barber__role">Mestre · Fundador</span>
+              <p>
+                14 anos de ofício. Especialista em barba à navalha e cortes clássicos com toque
+                contemporâneo. Treinou em Lisboa e Buenos Aires.
+              </p>
+              <ul>
+                <li>Barba clássica</li>
+                <li>Corte social</li>
+                <li>Consultoria</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="barber" data-reveal>
+            <div class="barber__img-wrap">
+              <img src="img/barber-2.png" alt="Léo Vasconcelos, barbeiro" />
+              <span class="barber__num">M—02</span>
+            </div>
+            <div class="barber__info">
+              <h3>Léo <em>Vasconcelos</em></h3>
+              <span class="barber__role">Barbeiro Sênior</span>
+              <p>
+                Olho de cirurgião para fades e texturas. Trabalha com tesoura japonesa e edita
+                cada milímetro até o corte respirar exatamente onde deve.
+              </p>
+              <ul>
+                <li>Skin fade</li>
+                <li>Texturização</li>
+                <li>Cabelo crespo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="barber" data-reveal>
+            <div class="barber__img-wrap">
+              <img src="img/barber-3.png" alt="Rafael Coutinho, barbeiro" />
+              <span class="barber__num">M—03</span>
+            </div>
+            <div class="barber__info">
+              <h3>Rafael <em>Coutinho</em></h3>
+              <span class="barber__role">Mestre de Barba</span>
+              <p>
+                Quem ama barba longa procura Rafael. Modela, alinha e cuida — com óleos próprios e
+                conhecimento profundo de tipos de fio.
+              </p>
+              <ul>
+                <li>Barba longa</li>
+                <li>Bigode</li>
+                <li>Coloração natural</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RITUAL / STATS -->
+      <section class="ritual" id="ritual">
+        <div class="section-head">
+          <span class="section-num">05 / Ritual</span>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="ritual__grid">
+          <div class="ritual__copy">
+            <h2 class="display" data-reveal>
+              Cada visita <br />
+              tem <em>cinco</em> <br />
+              gestos.
+            </h2>
+            <p data-reveal>
+              Não improvisamos. Existe uma coreografia da navalha. Existe uma ordem dos passos.
+              Existe um ritmo que o corpo reconhece e relaxa antes do primeiro toque.
+            </p>
+          </div>
+
+          <ol class="ritual__steps">
+            <li data-reveal>
+              <span class="ritual__num">i.</span>
+              <h4>Recepção</h4>
+              <p>Drink de cortesia, conversa breve, definição estética.</p>
+            </li>
+            <li data-reveal>
+              <span class="ritual__num">ii.</span>
+              <h4>Diagnóstico</h4>
+              <p>Análise de fio, formato de rosto, rotina e estilo.</p>
+            </li>
+            <li data-reveal>
+              <span class="ritual__num">iii.</span>
+              <h4>Execução</h4>
+              <p>Corte e/ou barba conduzidos sem pressa, em silêncio.</p>
+            </li>
+            <li data-reveal>
+              <span class="ritual__num">iv.</span>
+              <h4>Finalização</h4>
+              <p>Produtos artesanais, massagem rápida, espelho final.</p>
+            </li>
+            <li data-reveal>
+              <span class="ritual__num">v.</span>
+              <h4>Saída</h4>
+              <p>Whisky no balcão, próxima reserva agendada à mão.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="counters">
+          <div class="counter" data-reveal>
+            <span class="counter__val" data-count="1840">0</span>
+            <span class="counter__label">clientes regulares</span>
+          </div>
+          <div class="counter" data-reveal>
+            <span class="counter__val" data-count="6">0</span>
+            <span class="counter__label">anos de ofício</span>
+          </div>
+          <div class="counter" data-reveal>
+            <span class="counter__val" data-count="12">0</span>
+            <span class="counter__label">lâminas afiadas/dia</span>
+          </div>
+          <div class="counter" data-reveal>
+            <span class="counter__val" data-count="98">0</span>
+            <span class="counter__label">% voltam</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="testimonials">
+        <div class="section-head">
+          <span class="section-num">06 / Vozes</span>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="testimonials__list">
+          <blockquote data-reveal>
+            <p>
+              Saí de lá com a sensação de quem voltou de um <em>retiro</em>. O corte foi quase
+              consequência.
+            </p>
+            <footer>— Bruno Tavares · cliente desde 2021</footer>
+          </blockquote>
+
+          <blockquote data-reveal>
+            <p>
+              Davi entendeu o que eu queria <em>antes de eu mesmo</em> entender. Não troco por
+              barbearia nenhuma.
+            </p>
+            <footer>— Antônio Salles · cliente desde 2020</footer>
+          </blockquote>
+
+          <blockquote data-reveal>
+            <p>
+              É o tipo de lugar onde você marca <em>cedo</em> pra atrasar o relógio depois.
+            </p>
+            <footer>— Marcos Lyra · cliente desde 2022</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- TOOLS / DETAIL -->
+      <section class="detail">
+        <div class="detail__img">
+          <img src="img/tools.png" alt="Navalha de pérola, pincel de texugo e óleo capilar artesanal" />
+        </div>
+        <div class="detail__copy">
+          <span class="eyebrow">Ferramentas</span>
+          <h2 class="display" data-reveal>
+            Lâminas <em>alemãs</em>. <br />
+            Pincéis de <em>texugo</em>. <br />
+            Óleos da <em>casa</em>.
+          </h2>
+          <p data-reveal>
+            Cada ferramenta é escolhida a dedo e batizada com nome próprio. A navalha não é um
+            instrumento — é um companheiro de trabalho.
+          </p>
+        </div>
+      </section>
+
+      <!-- BOOKING -->
+      <section class="booking" id="agendar">
+        <div class="section-head">
+          <span class="section-num">07 / Reserva</span>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="booking__grid">
+          <div class="booking__copy">
+            <h2 class="display" data-reveal>
+              Reserve sua <br />
+              <em>cadeira</em>.
+            </h2>
+            <p data-reveal>
+              Atendemos com hora marcada. Confirmaremos sua sessão por mensagem em até duas horas.
+            </p>
+
+            <ul class="booking__info" data-reveal>
+              <li>
+                <span>Endereço</span>
+                Rua das Trincheiras, 142 · Boa Vista · Recife · PE
+              </li>
+              <li>
+                <span>Horário</span>
+                Ter–Sáb · 09h às 21h · Dom–Seg fechado
+              </li>
+              <li>
+                <span>Contato</span>
+                +55 81 98123-4567 · ola@ateliernavalha.com
+              </li>
+            </ul>
+          </div>
+
+          <form class="booking__form" data-reveal onsubmit="event.preventDefault(); document.getElementById('bookingSuccess').classList.add('on');">
+            <label>
+              <span>Nome</span>
+              <input type="text" required placeholder="Seu nome completo" />
+            </label>
+            <label>
+              <span>WhatsApp</span>
+              <input type="tel" required placeholder="(81) 9 0000-0000" />
+            </label>
+            <label>
+              <span>Serviço</span>
+              <select required>
+                <option>Corte de Autor</option>
+                <option>Barba à Navalha</option>
+                <option>Ritual Atelier</option>
+                <option>Tratamento Capilar</option>
+                <option>Sessão Padrinho</option>
+              </select>
+            </label>
+            <label>
+              <span>Mestre</span>
+              <select>
+                <option>Sem preferência</option>
+                <option>Davi Aragão</option>
+                <option>Léo Vasconcelos</option>
+                <option>Rafael Coutinho</option>
+              </select>
+            </label>
+            <label class="full">
+              <span>Data preferida</span>
+              <input type="date" required />
+            </label>
+
+            <button type="submit" class="cta cta--block">
+              <span>Confirmar Reserva</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none" />
+              </svg>
+            </button>
+
+            <p class="booking__success" id="bookingSuccess">
+              ✦ Reserva recebida. Em breve entraremos em contato.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__lockup">
+        <span class="footer__giant" aria-hidden="true">Navalha</span>
+      </div>
+
+      <div class="footer__grid">
+        <div>
+          <span class="eyebrow">Visite</span>
+          <p>
+            Rua das Trincheiras, 142 <br />
+            Boa Vista · Recife · PE <br />
+            50.060-001
+          </p>
+        </div>
+        <div>
+          <span class="eyebrow">Horário</span>
+          <p>
+            Terça a Sexta · 09h–21h <br />
+            Sábado · 09h–18h <br />
+            Domingo e Segunda · fechado
+          </p>
+        </div>
+        <div>
+          <span class="eyebrow">Siga</span>
+          <p>
+            <a href="#">Instagram ↗</a> <br />
+            <a href="#">YouTube ↗</a> <br />
+            <a href="#">Spotify (playlist) ↗</a>
+          </p>
+        </div>
+        <div>
+          <span class="eyebrow">Contato</span>
+          <p>
+            +55 81 98123-4567 <br />
+            ola@ateliernavalha.com <br />
+            imprensa@ateliernavalha.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bot">
+        <span>© 2026 Atelier Navalha. Todos os direitos afiados.</span>
+        <span>Design & código — <em>José Adrian</em> · portfólio</span>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  <script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="transform:translate(-${scrollX}px,-${scrollY}px);transform-origin:top left">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
